@@ -1,0 +1,14 @@
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\bin\Debug\Atividade.APP-vetor.exe.config
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\bin\Debug\Atividade.APP-vetor.exe
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\bin\Debug\Atividade.APP-vetor.pdb
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP-vetor.csproj.AssemblyReference.cache
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP_vetor.frmex1vetor.resources
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP_vetor.Properties.Resources.resources
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP-vetor.csproj.GenerateResource.cache
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP-vetor.csproj.CoreCompileInputs.cache
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP-vetor.exe
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP-vetor.pdb
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP-vetor.exe.config
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP_vetor.frmmenu.resources
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP_vetor.frmex3.resources
+C:\Users\angli\source\repos\Atividade.APP-vetor\Atividade.APP-vetor\obj\Debug\Atividade.APP_vetor.frmex33.resources
