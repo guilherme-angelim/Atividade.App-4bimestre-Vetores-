@@ -1,0 +1,1 @@
+Atividade solicitada pela professora: Nivia Damaceno Domingues. O programa foi inteiramente realizado em C# (C-Sharp), apropriando-se de processamentos em vetores (em sua maioria). Criador: Guilherme Ferreira Angelim - 1.D.S
